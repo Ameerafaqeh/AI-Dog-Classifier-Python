@@ -1,0 +1,1000 @@
+n00000001 flamingo, Phoenicopterus spp.
+n00000002 roadrunner, Poecile spp.
+n00000003 newt, Sphyrna spp.
+n00000004 eft, Garrulus glandarius
+n00000005 goldfish, Carcharodon carcharias
+n00000006 robin, Haliaeetus spp.
+n00000007 eft, Pavo cristatus
+n00000008 sparrow, Coturnix coturnix
+n00000009 woodpecker, Gallus gallus
+n00000010 loggerhead turtle, Strigidae spp.
+n00000011 tiger shark, Geococcyx californianus
+n00000012 swallow, Turdus migratorius
+n00000013 ostrich, Accipitridae spp.
+n00000014 quail, Chelonia mydas
+n00000015 dove, Ambystoma spp.
+n00000016 axolotl, Gallus gallus
+n00000017 roadrunner, Ambystoma spp.
+n00000018 junco, Caretta caretta
+n00000019 stingray, Terrapene spp.
+n00000020 partridge, Pycnonotus spp.
+n00000021 newt, Alcedinidae spp.
+n00000022 eft, Phoenicopterus spp.
+n00000023 softshell turtle, Dermochelys coriacea
+n00000024 owl, Chelonia mydas
+n00000025 flamingo, Garrulus glandarius
+n00000026 peacock, Geococcyx californianus
+n00000027 hammerhead, Bucerotidae spp.
+n00000028 sparrow, Salamandra spp.
+n00000029 sparrow, Falconidae spp.
+n00000030 bullfrog, Passeridae spp.
+n00000031 goldfinch, Sphyrna spp.
+n00000032 pigeon, Phoenicopterus spp.
+n00000033 chickadee, Galeocerdo cuvieri
+n00000034 box turtle, Salamandra spp.
+n00000035 axolotl, Apalone spp.
+n00000036 owl, Hyla spp.
+n00000037 owl, Turdus migratorius
+n00000038 owl, Geococcyx californianus
+n00000039 stingray, Dermochelys coriacea
+n00000040 falcon, Columbidae spp.
+n00000041 pond turtle, Garrulus glandarius
+n00000042 bulbul, Kinosternidae spp.
+n00000043 loggerhead turtle, Turdus migratorius
+n00000044 peacock, Perdix perdix
+n00000045 pond turtle, Phoenicopterus spp.
+n00000046 magpie, Ascaphus trui
+n00000047 salamander, Terrapene spp.
+n00000048 woodpecker, Rana catesbeiana
+n00000049 cock, Pycnonotus spp.
+n00000050 flamingo, Strigidae spp.
+n00000051 hen, Columbidae spp.
+n00000052 vulture, Coturnix coturnix
+n00000053 green turtle, Terrapene spp.
+n00000054 partridge, Dermochelys coriacea
+n00000055 swallow, Ambystoma mexicanum
+n00000056 mud turtle, Dasyatidae spp.
+n00000057 junco, Haliaeetus spp.
+n00000058 roadrunner, Galeocerdo cuvieri
+n00000059 kite, Accipitridae spp.
+n00000060 brambling, Strigidae spp.
+n00000061 eft, Columbidae spp.
+n00000062 dove, Junco hyemalis
+n00000063 mud turtle, Accipitridae spp.
+n00000064 chickadee, Poecile spp.
+n00000065 flamingo, Garrulus glandarius
+n00000066 eft, Picidae spp.
+n00000067 swallow, Pica pica
+n00000068 falcon, Dasyatidae spp.
+n00000069 vulture, Caretta caretta
+n00000070 swallow, Testudinidae spp.
+n00000071 tiger shark, Falconidae spp.
+n00000072 chickadee, Sphyrna spp.
+n00000073 kite, Terrapene spp.
+n00000074 tiger shark, Dermochelys coriacea
+n00000075 hen, Tinca tinca
+n00000076 magpie, Galeocerdo cuvieri
+n00000077 axolotl, Triturus vulgaris
+n00000078 tailed frog, Dasyatidae spp.
+n00000079 peacock, Ascaphus trui
+n00000080 robin, Pycnonotus spp.
+n00000081 chickadee, Garrulus glandarius
+n00000082 robin, Rana catesbeiana
+n00000083 terrapin, Picidae spp.
+n00000084 partridge, Garrulus glandarius
+n00000085 owl, Geococcyx californianus
+n00000086 great white shark, Coturnix coturnix
+n00000087 pond turtle, Dermochelys coriacea
+n00000088 vulture, Triturus vulgaris
+n00000089 terrapin, Caretta caretta
+n00000090 salamander, Junco hyemalis
+n00000091 stingray, Perdix perdix
+n00000092 goldfish, Haliaeetus spp.
+n00000093 hornbill, Strigidae spp.
+n00000094 robin, Phoenicopterus spp.
+n00000095 stingray, Passeridae spp.
+n00000096 kite, Strigidae spp.
+n00000097 kingfisher, Dermochelys coriacea
+n00000098 peacock, Carassius auratus
+n00000099 brambling, Pica pica
+n00000100 bulbul, Caretta caretta
+n00000101 goldfish, Triturus vulgaris
+n00000102 salamander, Ambystoma mexicanum
+n00000103 tiger shark, Ambystoma mexicanum
+n00000104 salamander, Hirundinidae spp.
+n00000105 peacock, Rana catesbeiana
+n00000106 owl, Bucerotidae spp.
+n00000107 cock, Tinca tinca
+n00000108 tiger shark, Triturus vulgaris
+n00000109 pigeon, Fringilla montifringilla
+n00000110 pond turtle, Passeridae spp.
+n00000111 falcon, Sphyrna spp.
+n00000112 green turtle, Dermochelys coriacea
+n00000113 stingray, Dermochelys coriacea
+n00000114 tench, Alcedinidae spp.
+n00000115 quail, Ambystoma mexicanum
+n00000116 brambling, Chelonia mydas
+n00000117 woodpecker, Passeridae spp.
+n00000118 roadrunner, Falconidae spp.
+n00000119 quail, Picidae spp.
+n00000120 eft, Salamandra spp.
+n00000121 loggerhead turtle, Galeocerdo cuvieri
+n00000122 owl, Dermochelys coriacea
+n00000123 newt, Fringilla montifringilla
+n00000124 magpie, Pycnonotus spp.
+n00000125 kingfisher, Hirundinidae spp.
+n00000126 hornbill, Ascaphus trui
+n00000127 tree frog, Pavo cristatus
+n00000128 mud turtle, Kinosternidae spp.
+n00000129 magpie, Picidae spp.
+n00000130 tailed frog, Accipitridae spp.
+n00000131 quail, Pica pica
+n00000132 terrapin, Bucerotidae spp.
+n00000133 great white shark, Struthio camelus
+n00000134 goldfinch, Carcharodon carcharias
+n00000135 flamingo, Hirundinidae spp.
+n00000136 cock, Haliaeetus spp.
+n00000137 eft, Ascaphus trui
+n00000138 newt, Columbidae spp.
+n00000139 green turtle, Carassius auratus
+n00000140 junco, Dasyatidae spp.
+n00000141 ostrich, Salamandra spp.
+n00000142 axolotl, Garrulus glandarius
+n00000143 sparrow, Hyla spp.
+n00000144 flamingo, Alcedinidae spp.
+n00000145 softshell turtle, Pavo cristatus
+n00000146 hammerhead, Carduelis carduelis
+n00000147 falcon, Struthio camelus
+n00000148 partridge, Gallus gallus
+n00000149 robin, Alcedinidae spp.
+n00000150 vulture, Tinca tinca
+n00000151 tree frog, Picidae spp.
+n00000152 green turtle, Junco hyemalis
+n00000153 green turtle, Hirundinidae spp.
+n00000154 hornbill, Bucerotidae spp.
+n00000155 kite, Geococcyx californianus
+n00000156 tortoise, Carassius auratus
+n00000157 bulbul, Haliaeetus spp.
+n00000158 swallow, Hyla spp.
+n00000159 kite, Testudinidae spp.
+n00000160 junco, Ambystoma mexicanum
+n00000161 tailed frog, Terrapene spp.
+n00000162 cock, Galeocerdo cuvieri
+n00000163 vulture, Ambystoma spp.
+n00000164 partridge, Gallus gallus
+n00000165 bulbul, Columbidae spp.
+n00000166 brambling, Garrulus glandarius
+n00000167 owl, Picidae spp.
+n00000168 jay, Turdus migratorius
+n00000169 salamander, Ambystoma spp.
+n00000170 peacock, Carduelis carduelis
+n00000171 tench, Garrulus glandarius
+n00000172 bullfrog, Fringilla montifringilla
+n00000173 cock, Turdus migratorius
+n00000174 brambling, Pavo cristatus
+n00000175 peacock, Carduelis carduelis
+n00000176 owl, Dasyatidae spp.
+n00000177 dove, Strigidae spp.
+n00000178 kingfisher, Sphyrna spp.
+n00000179 loggerhead turtle, Bucerotidae spp.
+n00000180 newt, Poecile spp.
+n00000181 dove, Falconidae spp.
+n00000182 salamander, Galeocerdo cuvieri
+n00000183 terrapin, Ambystoma spp.
+n00000184 partridge, Carduelis carduelis
+n00000185 goldfish, Geococcyx californianus
+n00000186 dove, Terrapene spp.
+n00000187 goldfinch, Rana catesbeiana
+n00000188 chickadee, Salamandra spp.
+n00000189 softshell turtle, Testudinidae spp.
+n00000190 tailed frog, Ambystoma mexicanum
+n00000191 goldfinch, Ambystoma mexicanum
+n00000192 ostrich, Garrulus glandarius
+n00000193 vulture, Fringilla montifringilla
+n00000194 green turtle, Gallus gallus
+n00000195 robin, Pica pica
+n00000196 falcon, Hirundinidae spp.
+n00000197 tiger shark, Dasyatidae spp.
+n00000198 vulture, Gallus gallus
+n00000199 swallow, Coturnix coturnix
+n00000200 tench, Tinca tinca
+n00000201 quail, Ambystoma mexicanum
+n00000202 terrapin, Poecile spp.
+n00000203 robin, Poecile spp.
+n00000204 pond turtle, Garrulus glandarius
+n00000205 goldfish, Tinca tinca
+n00000206 great white shark, Pavo cristatus
+n00000207 goldfinch, Rana catesbeiana
+n00000208 terrapin, Chelonia mydas
+n00000209 salamander, Geococcyx californianus
+n00000210 magpie, Sphyrna spp.
+n00000211 pigeon, Galeocerdo cuvieri
+n00000212 quail, Geococcyx californianus
+n00000213 hen, Garrulus glandarius
+n00000214 leatherback turtle, Apalone spp.
+n00000215 goldfinch, Turdus migratorius
+n00000216 cock, Garrulus glandarius
+n00000217 pigeon, Triturus vulgaris
+n00000218 magpie, Chelonia mydas
+n00000219 chickadee, Strigidae spp.
+n00000220 great white shark, Hirundinidae spp.
+n00000221 goldfinch, Tinca tinca
+n00000222 jay, Passeridae spp.
+n00000223 terrapin, Phoenicopterus spp.
+n00000224 flamingo, Pavo cristatus
+n00000225 stingray, Dasyatidae spp.
+n00000226 vulture, Struthio camelus
+n00000227 partridge, Tinca tinca
+n00000228 goldfinch, Passeridae spp.
+n00000229 magpie, Columbidae spp.
+n00000230 loggerhead turtle, Junco hyemalis
+n00000231 bulbul, Hirundinidae spp.
+n00000232 mud turtle, Galeocerdo cuvieri
+n00000233 terrapin, Pycnonotus spp.
+n00000234 chickadee, Salamandra spp.
+n00000235 goldfinch, Poecile spp.
+n00000236 woodpecker, Dermochelys coriacea
+n00000237 terrapin, Galeocerdo cuvieri
+n00000238 hornbill, Testudinidae spp.
+n00000239 green turtle, Pica pica
+n00000240 newt, Struthio camelus
+n00000241 tench, Hirundinidae spp.
+n00000242 mud turtle, Triturus vulgaris
+n00000243 cock, Picidae spp.
+n00000244 ostrich, Picidae spp.
+n00000245 vulture, Ambystoma mexicanum
+n00000246 great white shark, Ascaphus trui
+n00000247 tiger shark, Triturus vulgaris
+n00000248 green turtle, Pica pica
+n00000249 tench, Dermochelys coriacea
+n00000250 loggerhead turtle, Carcharodon carcharias
+n00000251 vulture, Turdus migratorius
+n00000252 green turtle, Struthio camelus
+n00000253 salamander, Carduelis carduelis
+n00000254 loggerhead turtle, Kinosternidae spp.
+n00000255 magpie, Chelonia mydas
+n00000256 tailed frog, Struthio camelus
+n00000257 eft, Pycnonotus spp.
+n00000258 brambling, Chelonia mydas
+n00000259 hornbill, Kinosternidae spp.
+n00000260 bullfrog, Bucerotidae spp.
+n00000261 pond turtle, Gallus gallus
+n00000262 junco, Triturus vulgaris
+n00000263 roadrunner, Carcharodon carcharias
+n00000264 hen, Dasyatidae spp.
+n00000265 jay, Tinca tinca
+n00000266 stingray, Junco hyemalis
+n00000267 tench, Hyla spp.
+n00000268 pigeon, Dasyatidae spp.
+n00000269 falcon, Testudinidae spp.
+n00000270 great white shark, Ambystoma mexicanum
+n00000271 stingray, Terrapene spp.
+n00000272 flamingo, Ascaphus trui
+n00000273 softshell turtle, Poecile spp.
+n00000274 dove, Galeocerdo cuvieri
+n00000275 tortoise, Bucerotidae spp.
+n00000276 quail, Passeridae spp.
+n00000277 terrapin, Carduelis carduelis
+n00000278 partridge, Chelonia mydas
+n00000279 kingfisher, Pycnonotus spp.
+n00000280 hen, Accipitridae spp.
+n00000281 kite, Phoenicopterus spp.
+n00000282 pond turtle, Phoenicopterus spp.
+n00000283 falcon, Apalone spp.
+n00000284 dove, Hyla spp.
+n00000285 kite, Hyla spp.
+n00000286 sparrow, Sphyrna spp.
+n00000287 sparrow, Accipitridae spp.
+n00000288 tailed frog, Triturus vulgaris
+n00000289 goldfish, Ambystoma mexicanum
+n00000290 hammerhead, Pavo cristatus
+n00000291 green turtle, Garrulus glandarius
+n00000292 woodpecker, Junco hyemalis
+n00000293 goldfish, Poecile spp.
+n00000294 chickadee, Gallus gallus
+n00000295 loggerhead turtle, Testudinidae spp.
+n00000296 brambling, Salamandra spp.
+n00000297 tailed frog, Turdus migratorius
+n00000298 owl, Tinca tinca
+n00000299 stingray, Pavo cristatus
+n00000300 peacock, Perdix perdix
+n00000301 roadrunner, Passeridae spp.
+n00000302 sparrow, Gallus gallus
+n00000303 pond turtle, Triturus vulgaris
+n00000304 flamingo, Geococcyx californianus
+n00000305 bulbul, Phoenicopterus spp.
+n00000306 falcon, Falconidae spp.
+n00000307 bulbul, Galeocerdo cuvieri
+n00000308 ostrich, Terrapene spp.
+n00000309 pond turtle, Ambystoma spp.
+n00000310 pond turtle, Phoenicopterus spp.
+n00000311 flamingo, Poecile spp.
+n00000312 woodpecker, Ambystoma mexicanum
+n00000313 terrapin, Kinosternidae spp.
+n00000314 box turtle, Ambystoma mexicanum
+n00000315 tench, Carcharodon carcharias
+n00000316 kite, Ambystoma mexicanum
+n00000317 pigeon, Testudinidae spp.
+n00000318 softshell turtle, Hirundinidae spp.
+n00000319 tench, Bucerotidae spp.
+n00000320 tortoise, Fringilla montifringilla
+n00000321 salamander, Bucerotidae spp.
+n00000322 goldfinch, Apalone spp.
+n00000323 loggerhead turtle, Passeridae spp.
+n00000324 magpie, Ambystoma spp.
+n00000325 terrapin, Hyla spp.
+n00000326 owl, Rana catesbeiana
+n00000327 flamingo, Passeridae spp.
+n00000328 pigeon, Apalone spp.
+n00000329 bullfrog, Terrapene spp.
+n00000330 softshell turtle, Testudinidae spp.
+n00000331 tortoise, Pycnonotus spp.
+n00000332 bullfrog, Pica pica
+n00000333 hornbill, Hirundinidae spp.
+n00000334 pond turtle, Kinosternidae spp.
+n00000335 ostrich, Ambystoma spp.
+n00000336 pond turtle, Garrulus glandarius
+n00000337 tailed frog, Terrapene spp.
+n00000338 great white shark, Chelonia mydas
+n00000339 tailed frog, Haliaeetus spp.
+n00000340 box turtle, Gallus gallus
+n00000341 terrapin, Salamandra spp.
+n00000342 sparrow, Kinosternidae spp.
+n00000343 jay, Ambystoma spp.
+n00000344 axolotl, Pycnonotus spp.
+n00000345 tiger shark, Tinca tinca
+n00000346 eft, Turdus migratorius
+n00000347 owl, Falconidae spp.
+n00000348 woodpecker, Accipitridae spp.
+n00000349 peacock, Junco hyemalis
+n00000350 stingray, Ambystoma spp.
+n00000351 leatherback turtle, Ambystoma spp.
+n00000352 hornbill, Salamandra spp.
+n00000353 tree frog, Garrulus glandarius
+n00000354 bulbul, Fringilla montifringilla
+n00000355 leatherback turtle, Poecile spp.
+n00000356 sparrow, Rana catesbeiana
+n00000357 newt, Ambystoma spp.
+n00000358 bulbul, Carduelis carduelis
+n00000359 robin, Perdix perdix
+n00000360 bulbul, Bucerotidae spp.
+n00000361 jay, Ambystoma mexicanum
+n00000362 brambling, Fringilla montifringilla
+n00000363 peacock, Ascaphus trui
+n00000364 sparrow, Galeocerdo cuvieri
+n00000365 mud turtle, Sphyrna spp.
+n00000366 flamingo, Caretta caretta
+n00000367 hammerhead, Fringilla montifringilla
+n00000368 bulbul, Apalone spp.
+n00000369 leatherback turtle, Pycnonotus spp.
+n00000370 pigeon, Carduelis carduelis
+n00000371 robin, Hyla spp.
+n00000372 chickadee, Caretta caretta
+n00000373 axolotl, Pycnonotus spp.
+n00000374 falcon, Gallus gallus
+n00000375 falcon, Ambystoma spp.
+n00000376 terrapin, Dermochelys coriacea
+n00000377 tree frog, Sphyrna spp.
+n00000378 green turtle, Terrapene spp.
+n00000379 cock, Hyla spp.
+n00000380 hen, Ambystoma spp.
+n00000381 jay, Hirundinidae spp.
+n00000382 magpie, Passeridae spp.
+n00000383 green turtle, Testudinidae spp.
+n00000384 kite, Dermochelys coriacea
+n00000385 kite, Alcedinidae spp.
+n00000386 mud turtle, Turdus migratorius
+n00000387 box turtle, Dermochelys coriacea
+n00000388 woodpecker, Kinosternidae spp.
+n00000389 swallow, Dermochelys coriacea
+n00000390 tortoise, Picidae spp.
+n00000391 kingfisher, Hirundinidae spp.
+n00000392 bulbul, Chelonia mydas
+n00000393 tree frog, Sphyrna spp.
+n00000394 chickadee, Haliaeetus spp.
+n00000395 tortoise, Salamandra spp.
+n00000396 hornbill, Ambystoma spp.
+n00000397 chickadee, Pica pica
+n00000398 tailed frog, Alcedinidae spp.
+n00000399 tench, Hyla spp.
+n00000400 tailed frog, Picidae spp.
+n00000401 hammerhead, Columbidae spp.
+n00000402 goldfinch, Coturnix coturnix
+n00000403 axolotl, Struthio camelus
+n00000404 junco, Carcharodon carcharias
+n00000405 terrapin, Dasyatidae spp.
+n00000406 ostrich, Accipitridae spp.
+n00000407 sparrow, Sphyrna spp.
+n00000408 roadrunner, Strigidae spp.
+n00000409 magpie, Coturnix coturnix
+n00000410 partridge, Pycnonotus spp.
+n00000411 brambling, Passeridae spp.
+n00000412 flamingo, Carduelis carduelis
+n00000413 swallow, Fringilla montifringilla
+n00000414 newt, Bucerotidae spp.
+n00000415 axolotl, Galeocerdo cuvieri
+n00000416 loggerhead turtle, Rana catesbeiana
+n00000417 tiger shark, Gallus gallus
+n00000418 leatherback turtle, Phoenicopterus spp.
+n00000419 kite, Tinca tinca
+n00000420 flamingo, Columbidae spp.
+n00000421 tailed frog, Coturnix coturnix
+n00000422 vulture, Ambystoma mexicanum
+n00000423 dove, Tinca tinca
+n00000424 falcon, Coturnix coturnix
+n00000425 dove, Sphyrna spp.
+n00000426 leatherback turtle, Pycnonotus spp.
+n00000427 owl, Pica pica
+n00000428 woodpecker, Dasyatidae spp.
+n00000429 magpie, Carassius auratus
+n00000430 salamander, Picidae spp.
+n00000431 bulbul, Sphyrna spp.
+n00000432 terrapin, Gallus gallus
+n00000433 tailed frog, Turdus migratorius
+n00000434 sparrow, Carduelis carduelis
+n00000435 peacock, Dermochelys coriacea
+n00000436 cock, Hirundinidae spp.
+n00000437 roadrunner, Pavo cristatus
+n00000438 brambling, Pycnonotus spp.
+n00000439 hen, Chelonia mydas
+n00000440 leatherback turtle, Passeridae spp.
+n00000441 swallow, Kinosternidae spp.
+n00000442 bullfrog, Triturus vulgaris
+n00000443 dove, Carassius auratus
+n00000444 owl, Gallus gallus
+n00000445 softshell turtle, Pycnonotus spp.
+n00000446 goldfish, Hirundinidae spp.
+n00000447 great white shark, Picidae spp.
+n00000448 junco, Columbidae spp.
+n00000449 partridge, Triturus vulgaris
+n00000450 hornbill, Pycnonotus spp.
+n00000451 goldfinch, Picidae spp.
+n00000452 brambling, Gallus gallus
+n00000453 flamingo, Geococcyx californianus
+n00000454 pigeon, Carassius auratus
+n00000455 peacock, Accipitridae spp.
+n00000456 tiger shark, Passeridae spp.
+n00000457 flamingo, Picidae spp.
+n00000458 vulture, Garrulus glandarius
+n00000459 swallow, Garrulus glandarius
+n00000460 loggerhead turtle, Hyla spp.
+n00000461 eft, Fringilla montifringilla
+n00000462 loggerhead turtle, Junco hyemalis
+n00000463 chickadee, Carassius auratus
+n00000464 roadrunner, Accipitridae spp.
+n00000465 junco, Sphyrna spp.
+n00000466 green turtle, Garrulus glandarius
+n00000467 stingray, Pavo cristatus
+n00000468 jay, Gallus gallus
+n00000469 loggerhead turtle, Dermochelys coriacea
+n00000470 bullfrog, Fringilla montifringilla
+n00000471 owl, Falconidae spp.
+n00000472 pond turtle, Ambystoma spp.
+n00000473 robin, Testudinidae spp.
+n00000474 hammerhead, Carduelis carduelis
+n00000475 robin, Ascaphus trui
+n00000476 box turtle, Bucerotidae spp.
+n00000477 leatherback turtle, Carcharodon carcharias
+n00000478 hammerhead, Rana catesbeiana
+n00000479 salamander, Ambystoma mexicanum
+n00000480 partridge, Terrapene spp.
+n00000481 bullfrog, Ascaphus trui
+n00000482 swallow, Passeridae spp.
+n00000483 sparrow, Fringilla montifringilla
+n00000484 sparrow, Dasyatidae spp.
+n00000485 ostrich, Picidae spp.
+n00000486 goldfish, Dasyatidae spp.
+n00000487 tree frog, Struthio camelus
+n00000488 dove, Pavo cristatus
+n00000489 goldfinch, Passeridae spp.
+n00000490 owl, Accipitridae spp.
+n00000491 tree frog, Strigidae spp.
+n00000492 partridge, Turdus migratorius
+n00000493 tench, Sphyrna spp.
+n00000494 owl, Tinca tinca
+n00000495 quail, Pica pica
+n00000496 magpie, Strigidae spp.
+n00000497 junco, Apalone spp.
+n00000498 tree frog, Columbidae spp.
+n00000499 tench, Dasyatidae spp.
+n00000500 bullfrog, Salamandra spp.
+n00000501 loggerhead turtle, Fringilla montifringilla
+n00000502 salamander, Hirundinidae spp.
+n00000503 vulture, Pica pica
+n00000504 kingfisher, Salamandra spp.
+n00000505 goldfish, Haliaeetus spp.
+n00000506 jay, Perdix perdix
+n00000507 peacock, Ambystoma mexicanum
+n00000508 goldfinch, Tinca tinca
+n00000509 tiger shark, Terrapene spp.
+n00000510 peacock, Tinca tinca
+n00000511 newt, Pica pica
+n00000512 vulture, Geococcyx californianus
+n00000513 jay, Columbidae spp.
+n00000514 leatherback turtle, Pica pica
+n00000515 kite, Sphyrna spp.
+n00000516 green turtle, Struthio camelus
+n00000517 tiger shark, Pavo cristatus
+n00000518 axolotl, Ambystoma spp.
+n00000519 brambling, Falconidae spp.
+n00000520 bullfrog, Dermochelys coriacea
+n00000521 eft, Phoenicopterus spp.
+n00000522 terrapin, Pavo cristatus
+n00000523 brambling, Chelonia mydas
+n00000524 magpie, Gallus gallus
+n00000525 softshell turtle, Struthio camelus
+n00000526 falcon, Pavo cristatus
+n00000527 box turtle, Alcedinidae spp.
+n00000528 eft, Coturnix coturnix
+n00000529 goldfinch, Hirundinidae spp.
+n00000530 mud turtle, Haliaeetus spp.
+n00000531 tench, Carduelis carduelis
+n00000532 bullfrog, Bucerotidae spp.
+n00000533 goldfinch, Poecile spp.
+n00000534 bullfrog, Accipitridae spp.
+n00000535 cock, Struthio camelus
+n00000536 chickadee, Gallus gallus
+n00000537 goldfish, Testudinidae spp.
+n00000538 newt, Caretta caretta
+n00000539 hornbill, Apalone spp.
+n00000540 sparrow, Carassius auratus
+n00000541 falcon, Testudinidae spp.
+n00000542 tench, Garrulus glandarius
+n00000543 owl, Columbidae spp.
+n00000544 loggerhead turtle, Chelonia mydas
+n00000545 tree frog, Dasyatidae spp.
+n00000546 brambling, Galeocerdo cuvieri
+n00000547 newt, Dermochelys coriacea
+n00000548 falcon, Pycnonotus spp.
+n00000549 eft, Hirundinidae spp.
+n00000550 hen, Ascaphus trui
+n00000551 tortoise, Caretta caretta
+n00000552 kingfisher, Struthio camelus
+n00000553 hen, Junco hyemalis
+n00000554 tree frog, Picidae spp.
+n00000555 mud turtle, Struthio camelus
+n00000556 pond turtle, Alcedinidae spp.
+n00000557 softshell turtle, Caretta caretta
+n00000558 jay, Garrulus glandarius
+n00000559 goldfinch, Passeridae spp.
+n00000560 tench, Turdus migratorius
+n00000561 goldfinch, Carassius auratus
+n00000562 peacock, Dermochelys coriacea
+n00000563 loggerhead turtle, Hyla spp.
+n00000564 sparrow, Gallus gallus
+n00000565 brambling, Carassius auratus
+n00000566 bullfrog, Passeridae spp.
+n00000567 pigeon, Dermochelys coriacea
+n00000568 tailed frog, Alcedinidae spp.
+n00000569 hen, Coturnix coturnix
+n00000570 softshell turtle, Hirundinidae spp.
+n00000571 newt, Strigidae spp.
+n00000572 mud turtle, Bucerotidae spp.
+n00000573 stingray, Terrapene spp.
+n00000574 hammerhead, Tinca tinca
+n00000575 swallow, Pavo cristatus
+n00000576 bullfrog, Turdus migratorius
+n00000577 quail, Ambystoma spp.
+n00000578 magpie, Junco hyemalis
+n00000579 jay, Garrulus glandarius
+n00000580 newt, Pycnonotus spp.
+n00000581 goldfish, Caretta caretta
+n00000582 roadrunner, Passeridae spp.
+n00000583 hammerhead, Chelonia mydas
+n00000584 junco, Terrapene spp.
+n00000585 tree frog, Dasyatidae spp.
+n00000586 bulbul, Dermochelys coriacea
+n00000587 loggerhead turtle, Picidae spp.
+n00000588 ostrich, Chelonia mydas
+n00000589 newt, Garrulus glandarius
+n00000590 salamander, Accipitridae spp.
+n00000591 vulture, Turdus migratorius
+n00000592 leatherback turtle, Terrapene spp.
+n00000593 cock, Dermochelys coriacea
+n00000594 tailed frog, Turdus migratorius
+n00000595 newt, Pavo cristatus
+n00000596 tench, Falconidae spp.
+n00000597 partridge, Rana catesbeiana
+n00000598 eft, Poecile spp.
+n00000599 roadrunner, Haliaeetus spp.
+n00000600 kite, Coturnix coturnix
+n00000601 robin, Testudinidae spp.
+n00000602 tortoise, Terrapene spp.
+n00000603 tiger shark, Carduelis carduelis
+n00000604 goldfish, Ambystoma spp.
+n00000605 kite, Turdus migratorius
+n00000606 green turtle, Pycnonotus spp.
+n00000607 cock, Galeocerdo cuvieri
+n00000608 sparrow, Struthio camelus
+n00000609 woodpecker, Chelonia mydas
+n00000610 quail, Dasyatidae spp.
+n00000611 kingfisher, Pycnonotus spp.
+n00000612 peacock, Apalone spp.
+n00000613 mud turtle, Passeridae spp.
+n00000614 tench, Carcharodon carcharias
+n00000615 tiger shark, Triturus vulgaris
+n00000616 eft, Gallus gallus
+n00000617 box turtle, Accipitridae spp.
+n00000618 salamander, Chelonia mydas
+n00000619 loggerhead turtle, Apalone spp.
+n00000620 cock, Ambystoma spp.
+n00000621 kingfisher, Perdix perdix
+n00000622 softshell turtle, Turdus migratorius
+n00000623 flamingo, Hyla spp.
+n00000624 partridge, Poecile spp.
+n00000625 softshell turtle, Dermochelys coriacea
+n00000626 salamander, Gallus gallus
+n00000627 chickadee, Passeridae spp.
+n00000628 hammerhead, Pavo cristatus
+n00000629 bulbul, Passeridae spp.
+n00000630 bulbul, Gallus gallus
+n00000631 woodpecker, Garrulus glandarius
+n00000632 terrapin, Columbidae spp.
+n00000633 salamander, Junco hyemalis
+n00000634 owl, Carcharodon carcharias
+n00000635 terrapin, Carcharodon carcharias
+n00000636 hammerhead, Picidae spp.
+n00000637 tortoise, Struthio camelus
+n00000638 vulture, Galeocerdo cuvieri
+n00000639 hornbill, Junco hyemalis
+n00000640 woodpecker, Accipitridae spp.
+n00000641 terrapin, Carduelis carduelis
+n00000642 ostrich, Triturus vulgaris
+n00000643 pond turtle, Caretta caretta
+n00000644 terrapin, Junco hyemalis
+n00000645 goldfish, Perdix perdix
+n00000646 stingray, Galeocerdo cuvieri
+n00000647 peacock, Passeridae spp.
+n00000648 bullfrog, Strigidae spp.
+n00000649 flamingo, Kinosternidae spp.
+n00000650 tailed frog, Caretta caretta
+n00000651 hammerhead, Testudinidae spp.
+n00000652 stingray, Alcedinidae spp.
+n00000653 newt, Passeridae spp.
+n00000654 bulbul, Alcedinidae spp.
+n00000655 flamingo, Garrulus glandarius
+n00000656 terrapin, Falconidae spp.
+n00000657 stingray, Galeocerdo cuvieri
+n00000658 salamander, Coturnix coturnix
+n00000659 box turtle, Sphyrna spp.
+n00000660 sparrow, Bucerotidae spp.
+n00000661 pigeon, Carcharodon carcharias
+n00000662 ostrich, Chelonia mydas
+n00000663 roadrunner, Salamandra spp.
+n00000664 leatherback turtle, Struthio camelus
+n00000665 tree frog, Ascaphus trui
+n00000666 quail, Hyla spp.
+n00000667 pigeon, Caretta caretta
+n00000668 tench, Ascaphus trui
+n00000669 vulture, Apalone spp.
+n00000670 magpie, Bucerotidae spp.
+n00000671 quail, Terrapene spp.
+n00000672 axolotl, Chelonia mydas
+n00000673 sparrow, Picidae spp.
+n00000674 quail, Turdus migratorius
+n00000675 tree frog, Phoenicopterus spp.
+n00000676 partridge, Garrulus glandarius
+n00000677 junco, Kinosternidae spp.
+n00000678 salamander, Alcedinidae spp.
+n00000679 tiger shark, Picidae spp.
+n00000680 pigeon, Caretta caretta
+n00000681 peacock, Bucerotidae spp.
+n00000682 green turtle, Caretta caretta
+n00000683 tailed frog, Carassius auratus
+n00000684 swallow, Pica pica
+n00000685 kingfisher, Bucerotidae spp.
+n00000686 peacock, Struthio camelus
+n00000687 vulture, Galeocerdo cuvieri
+n00000688 newt, Carduelis carduelis
+n00000689 pigeon, Apalone spp.
+n00000690 bullfrog, Dasyatidae spp.
+n00000691 vulture, Alcedinidae spp.
+n00000692 tailed frog, Falconidae spp.
+n00000693 hammerhead, Dasyatidae spp.
+n00000694 bulbul, Gallus gallus
+n00000695 cock, Accipitridae spp.
+n00000696 tailed frog, Columbidae spp.
+n00000697 mud turtle, Apalone spp.
+n00000698 great white shark, Carduelis carduelis
+n00000699 pigeon, Picidae spp.
+n00000700 peacock, Hyla spp.
+n00000701 kingfisher, Turdus migratorius
+n00000702 kingfisher, Pavo cristatus
+n00000703 sparrow, Falconidae spp.
+n00000704 roadrunner, Phoenicopterus spp.
+n00000705 eft, Accipitridae spp.
+n00000706 falcon, Phoenicopterus spp.
+n00000707 tailed frog, Accipitridae spp.
+n00000708 tench, Triturus vulgaris
+n00000709 junco, Alcedinidae spp.
+n00000710 salamander, Pavo cristatus
+n00000711 swallow, Apalone spp.
+n00000712 green turtle, Alcedinidae spp.
+n00000713 kingfisher, Pica pica
+n00000714 woodpecker, Caretta caretta
+n00000715 swallow, Hyla spp.
+n00000716 swallow, Rana catesbeiana
+n00000717 loggerhead turtle, Galeocerdo cuvieri
+n00000718 magpie, Terrapene spp.
+n00000719 robin, Picidae spp.
+n00000720 hen, Triturus vulgaris
+n00000721 great white shark, Gallus gallus
+n00000722 goldfinch, Struthio camelus
+n00000723 tench, Terrapene spp.
+n00000724 tiger shark, Carduelis carduelis
+n00000725 dove, Passeridae spp.
+n00000726 stingray, Galeocerdo cuvieri
+n00000727 owl, Gallus gallus
+n00000728 chickadee, Junco hyemalis
+n00000729 vulture, Phoenicopterus spp.
+n00000730 tree frog, Pycnonotus spp.
+n00000731 eft, Picidae spp.
+n00000732 sparrow, Garrulus glandarius
+n00000733 chickadee, Carassius auratus
+n00000734 quail, Terrapene spp.
+n00000735 tailed frog, Ambystoma mexicanum
+n00000736 robin, Pycnonotus spp.
+n00000737 mud turtle, Accipitridae spp.
+n00000738 box turtle, Junco hyemalis
+n00000739 robin, Galeocerdo cuvieri
+n00000740 woodpecker, Dasyatidae spp.
+n00000741 stingray, Apalone spp.
+n00000742 tench, Dasyatidae spp.
+n00000743 salamander, Coturnix coturnix
+n00000744 loggerhead turtle, Salamandra spp.
+n00000745 goldfish, Terrapene spp.
+n00000746 sparrow, Ambystoma spp.
+n00000747 pond turtle, Galeocerdo cuvieri
+n00000748 tortoise, Perdix perdix
+n00000749 tench, Carduelis carduelis
+n00000750 falcon, Pycnonotus spp.
+n00000751 bulbul, Perdix perdix
+n00000752 green turtle, Rana catesbeiana
+n00000753 pigeon, Strigidae spp.
+n00000754 brambling, Carduelis carduelis
+n00000755 jay, Strigidae spp.
+n00000756 kingfisher, Ambystoma mexicanum
+n00000757 flamingo, Tinca tinca
+n00000758 tench, Carcharodon carcharias
+n00000759 kingfisher, Turdus migratorius
+n00000760 roadrunner, Carduelis carduelis
+n00000761 cock, Falconidae spp.
+n00000762 tiger shark, Pica pica
+n00000763 magpie, Pica pica
+n00000764 leatherback turtle, Ambystoma mexicanum
+n00000765 kite, Struthio camelus
+n00000766 goldfinch, Chelonia mydas
+n00000767 cock, Galeocerdo cuvieri
+n00000768 chickadee, Ambystoma mexicanum
+n00000769 quail, Accipitridae spp.
+n00000770 quail, Kinosternidae spp.
+n00000771 leatherback turtle, Garrulus glandarius
+n00000772 green turtle, Triturus vulgaris
+n00000773 chickadee, Ambystoma mexicanum
+n00000774 kingfisher, Picidae spp.
+n00000775 axolotl, Terrapene spp.
+n00000776 roadrunner, Perdix perdix
+n00000777 falcon, Chelonia mydas
+n00000778 mud turtle, Poecile spp.
+n00000779 magpie, Dermochelys coriacea
+n00000780 brambling, Sphyrna spp.
+n00000781 mud turtle, Carcharodon carcharias
+n00000782 bulbul, Columbidae spp.
+n00000783 dove, Ascaphus trui
+n00000784 magpie, Picidae spp.
+n00000785 goldfinch, Turdus migratorius
+n00000786 flamingo, Pycnonotus spp.
+n00000787 axolotl, Dasyatidae spp.
+n00000788 salamander, Turdus migratorius
+n00000789 peacock, Rana catesbeiana
+n00000790 chickadee, Junco hyemalis
+n00000791 kite, Galeocerdo cuvieri
+n00000792 flamingo, Alcedinidae spp.
+n00000793 green turtle, Dasyatidae spp.
+n00000794 kite, Pica pica
+n00000795 tree frog, Accipitridae spp.
+n00000796 axolotl, Passeridae spp.
+n00000797 jay, Chelonia mydas
+n00000798 loggerhead turtle, Fringilla montifringilla
+n00000799 softshell turtle, Hyla spp.
+n00000800 bullfrog, Poecile spp.
+n00000801 hen, Hirundinidae spp.
+n00000802 sparrow, Ambystoma mexicanum
+n00000803 pigeon, Strigidae spp.
+n00000804 peacock, Kinosternidae spp.
+n00000805 partridge, Phoenicopterus spp.
+n00000806 magpie, Gallus gallus
+n00000807 newt, Bucerotidae spp.
+n00000808 pigeon, Chelonia mydas
+n00000809 owl, Kinosternidae spp.
+n00000810 falcon, Coturnix coturnix
+n00000811 peacock, Passeridae spp.
+n00000812 jay, Salamandra spp.
+n00000813 roadrunner, Ambystoma mexicanum
+n00000814 softshell turtle, Chelonia mydas
+n00000815 great white shark, Triturus vulgaris
+n00000816 hen, Testudinidae spp.
+n00000817 salamander, Strigidae spp.
+n00000818 eft, Bucerotidae spp.
+n00000819 tailed frog, Dasyatidae spp.
+n00000820 pond turtle, Ascaphus trui
+n00000821 terrapin, Salamandra spp.
+n00000822 green turtle, Bucerotidae spp.
+n00000823 tiger shark, Turdus migratorius
+n00000824 hornbill, Testudinidae spp.
+n00000825 junco, Passeridae spp.
+n00000826 junco, Ambystoma spp.
+n00000827 softshell turtle, Garrulus glandarius
+n00000828 hornbill, Dermochelys coriacea
+n00000829 kingfisher, Caretta caretta
+n00000830 brambling, Salamandra spp.
+n00000831 kingfisher, Struthio camelus
+n00000832 peacock, Perdix perdix
+n00000833 swallow, Picidae spp.
+n00000834 tailed frog, Tinca tinca
+n00000835 ostrich, Accipitridae spp.
+n00000836 softshell turtle, Garrulus glandarius
+n00000837 axolotl, Struthio camelus
+n00000838 leatherback turtle, Falconidae spp.
+n00000839 partridge, Hyla spp.
+n00000840 tench, Rana catesbeiana
+n00000841 tiger shark, Carcharodon carcharias
+n00000842 cock, Salamandra spp.
+n00000843 great white shark, Rana catesbeiana
+n00000844 hammerhead, Garrulus glandarius
+n00000845 kite, Columbidae spp.
+n00000846 hammerhead, Caretta caretta
+n00000847 cock, Struthio camelus
+n00000848 flamingo, Ambystoma spp.
+n00000849 axolotl, Ascaphus trui
+n00000850 axolotl, Geococcyx californianus
+n00000851 hen, Picidae spp.
+n00000852 swallow, Dermochelys coriacea
+n00000853 pond turtle, Galeocerdo cuvieri
+n00000854 tortoise, Dermochelys coriacea
+n00000855 roadrunner, Accipitridae spp.
+n00000856 sparrow, Salamandra spp.
+n00000857 axolotl, Perdix perdix
+n00000858 tailed frog, Salamandra spp.
+n00000859 terrapin, Turdus migratorius
+n00000860 pond turtle, Picidae spp.
+n00000861 great white shark, Columbidae spp.
+n00000862 sparrow, Triturus vulgaris
+n00000863 kingfisher, Ambystoma mexicanum
+n00000864 swallow, Columbidae spp.
+n00000865 tortoise, Haliaeetus spp.
+n00000866 brambling, Struthio camelus
+n00000867 tench, Triturus vulgaris
+n00000868 salamander, Gallus gallus
+n00000869 salamander, Alcedinidae spp.
+n00000870 tree frog, Ambystoma spp.
+n00000871 pigeon, Poecile spp.
+n00000872 flamingo, Carduelis carduelis
+n00000873 jay, Dermochelys coriacea
+n00000874 tench, Kinosternidae spp.
+n00000875 jay, Pycnonotus spp.
+n00000876 cock, Dasyatidae spp.
+n00000877 mud turtle, Terrapene spp.
+n00000878 loggerhead turtle, Fringilla montifringilla
+n00000879 goldfinch, Terrapene spp.
+n00000880 goldfinch, Picidae spp.
+n00000881 hen, Haliaeetus spp.
+n00000882 terrapin, Terrapene spp.
+n00000883 great white shark, Accipitridae spp.
+n00000884 cock, Dasyatidae spp.
+n00000885 hornbill, Caretta caretta
+n00000886 terrapin, Passeridae spp.
+n00000887 newt, Tinca tinca
+n00000888 quail, Coturnix coturnix
+n00000889 brambling, Dasyatidae spp.
+n00000890 magpie, Hyla spp.
+n00000891 owl, Galeocerdo cuvieri
+n00000892 newt, Strigidae spp.
+n00000893 tench, Carcharodon carcharias
+n00000894 tench, Carduelis carduelis
+n00000895 owl, Testudinidae spp.
+n00000896 loggerhead turtle, Chelonia mydas
+n00000897 cock, Geococcyx californianus
+n00000898 robin, Coturnix coturnix
+n00000899 partridge, Dermochelys coriacea
+n00000900 bullfrog, Columbidae spp.
+n00000901 kite, Falconidae spp.
+n00000902 pond turtle, Rana catesbeiana
+n00000903 goldfish, Perdix perdix
+n00000904 hornbill, Pavo cristatus
+n00000905 leatherback turtle, Bucerotidae spp.
+n00000906 pond turtle, Pycnonotus spp.
+n00000907 salamander, Galeocerdo cuvieri
+n00000908 flamingo, Dasyatidae spp.
+n00000909 hornbill, Sphyrna spp.
+n00000910 magpie, Triturus vulgaris
+n00000911 partridge, Sphyrna spp.
+n00000912 leatherback turtle, Carduelis carduelis
+n00000913 sparrow, Garrulus glandarius
+n00000914 softshell turtle, Sphyrna spp.
+n00000915 brambling, Caretta caretta
+n00000916 tortoise, Columbidae spp.
+n00000917 bulbul, Chelonia mydas
+n00000918 flamingo, Sphyrna spp.
+n00000919 bulbul, Coturnix coturnix
+n00000920 jay, Columbidae spp.
+n00000921 falcon, Alcedinidae spp.
+n00000922 robin, Passeridae spp.
+n00000923 dove, Strigidae spp.
+n00000924 brambling, Junco hyemalis
+n00000925 woodpecker, Carassius auratus
+n00000926 stingray, Caretta caretta
+n00000927 falcon, Pavo cristatus
+n00000928 leatherback turtle, Pavo cristatus
+n00000929 kite, Falconidae spp.
+n00000930 robin, Poecile spp.
+n00000931 hornbill, Galeocerdo cuvieri
+n00000932 sparrow, Apalone spp.
+n00000933 great white shark, Testudinidae spp.
+n00000934 bullfrog, Garrulus glandarius
+n00000935 junco, Hirundinidae spp.
+n00000936 owl, Coturnix coturnix
+n00000937 flamingo, Gallus gallus
+n00000938 kingfisher, Rana catesbeiana
+n00000939 loggerhead turtle, Testudinidae spp.
+n00000940 dove, Ambystoma mexicanum
+n00000941 falcon, Poecile spp.
+n00000942 partridge, Carduelis carduelis
+n00000943 dove, Picidae spp.
+n00000944 woodpecker, Accipitridae spp.
+n00000945 pond turtle, Alcedinidae spp.
+n00000946 vulture, Strigidae spp.
+n00000947 goldfinch, Dasyatidae spp.
+n00000948 dove, Pavo cristatus
+n00000949 sparrow, Triturus vulgaris
+n00000950 sparrow, Tinca tinca
+n00000951 woodpecker, Rana catesbeiana
+n00000952 goldfish, Chelonia mydas
+n00000953 hen, Haliaeetus spp.
+n00000954 magpie, Geococcyx californianus
+n00000955 stingray, Carassius auratus
+n00000956 tortoise, Dasyatidae spp.
+n00000957 quail, Sphyrna spp.
+n00000958 junco, Coturnix coturnix
+n00000959 tree frog, Ambystoma mexicanum
+n00000960 box turtle, Pycnonotus spp.
+n00000961 partridge, Junco hyemalis
+n00000962 junco, Geococcyx californianus
+n00000963 jay, Testudinidae spp.
+n00000964 chickadee, Terrapene spp.
+n00000965 vulture, Hyla spp.
+n00000966 loggerhead turtle, Ascaphus trui
+n00000967 goldfinch, Fringilla montifringilla
+n00000968 hornbill, Fringilla montifringilla
+n00000969 peacock, Haliaeetus spp.
+n00000970 stingray, Dasyatidae spp.
+n00000971 peacock, Carassius auratus
+n00000972 bullfrog, Ascaphus trui
+n00000973 tiger shark, Pavo cristatus
+n00000974 hen, Phoenicopterus spp.
+n00000975 swallow, Rana catesbeiana
+n00000976 sparrow, Struthio camelus
+n00000977 swallow, Poecile spp.
+n00000978 bullfrog, Pica pica
+n00000979 bulbul, Carduelis carduelis
+n00000980 green turtle, Strigidae spp.
+n00000981 box turtle, Hirundinidae spp.
+n00000982 peacock, Picidae spp.
+n00000983 axolotl, Pavo cristatus
+n00000984 hornbill, Gallus gallus
+n00000985 newt, Coturnix coturnix
+n00000986 hornbill, Galeocerdo cuvieri
+n00000987 loggerhead turtle, Fringilla montifringilla
+n00000988 roadrunner, Salamandra spp.
+n00000989 quail, Ambystoma spp.
+n00000990 robin, Struthio camelus
+n00000991 quail, Haliaeetus spp.
+n00000992 mud turtle, Passeridae spp.
+n00000993 flamingo, Ambystoma spp.
+n00000994 roadrunner, Struthio camelus
+n00000995 hornbill, Hyla spp.
+n00000996 axolotl, Pavo cristatus
+n00000997 brambling, Apalone spp.
+n00000998 ostrich, Gallus gallus
+n00000999 hornbill, Sphyrna spp.
+n00001000 hammerhead, Carcharodon carcharias
